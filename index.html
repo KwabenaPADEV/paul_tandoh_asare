@@ -1,251 +1,1023 @@
+
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Paul Tandoh Asare </title>
-  <meta name="description" content="Paul Tandoh Asare — technology student focused on secure systems, public-sector cybersecurity, and community STEM outreach.">
+
+  <title>Paul Tandoh Asare | Computer Science & Technology</title>
+
+  <meta name="description" content="Paul Tandoh Asare is an IT graduate and software developer interested in artificial intelligence, machine learning, software engineering, and intelligent information systems.">
+
+  <meta name="keywords" content="Paul Tandoh Asare, Computer Science, Artificial Intelligence, Machine Learning, Software Engineering, Intelligent Information Systems, Ghana">
+
+  <meta name="author" content="Paul Tandoh Asare">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
 
   <style>
-    :root{--bg:#f7f8fb;--accent:#0b5cff;--muted:#586069;--card:#ffffff}
-    *{box-sizing:border-box;margin:0;padding:0}
-    body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial; background:var(--bg); color:#0b0b0b; line-height:1.6}
-    .container{max-width:1000px;margin:auto;padding:20px}
-    header{text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px; margin-bottom:30px}
-   /* .photo{width:140px;height:140px;border-radius:50%;overflow:hidden;border:2px solid #e6e9f2;background:#ddd}
-    .photo img{width:100%;height:100%;object-fit:cover} */
-    .photo{
-  width:170px;
-  height:170px;
-  border-radius:50%;
-  overflow:hidden;
-  border:4px solid #ffffff;
-  box-shadow:0 8px 25px rgba(0,0,0,0.15);
-  background:#ddd;
-  cursor:pointer;
-  transition:transform .3s ease;
-}
+    :root {
+      --bg: #f7f8fb;
+      --accent: #0b5cff;
+      --accent-dark: #0848c7;
+      --muted: #586069;
+      --card: #ffffff;
+      --border: #eef2ff;
+      --text: #0b0b0b;
+    }
 
-.photo:hover{
-  transform:scale(1.05);
-}
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-.photo img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  object-position: center 20%;
-}
-    h1{font-family:Lora,serif;font-size:30px;margin-bottom:5px}
-    .lead{color:var(--muted);font-size:16px;margin-bottom:6px}
-    .meta{color:var(--muted);font-size:14px}
-    nav{margin-top:15px;display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
-    nav a{padding:6px 12px;border-radius:8px;background:#fff;border:1px solid #e6edff;text-decoration:none;color:#000;font-weight:600}
-    nav a:hover{background:var(--accent);color:#fff}
-    main{display:grid;grid-template-columns:1fr 320px;gap:28px}
-    .card{background:#fff;padding:22px;border-radius:12px;border:1px solid #eef2ff;margin-bottom:20px}
-    .h2{font-size:19px;font-weight:600;margin-bottom:12px}
-    .muted{color:var(--muted);font-size:14px}
-    ul{list-style:none}
-    li{padding:8px 0;border-bottom:1px dashed #eef2ff}
-    footer{text-align:center;margin-top:30px;color:var(--muted);font-size:14px}
-    @media(max-width:900px){main{grid-template-columns:1fr} .photo{width:100px;height:100px}}
+    html {
+      scroll-behavior: smooth;
+    }
 
-    /* Modal */
-.modal {
-  display: none;
-  position: fixed;
-  z-index: 999;
-  padding-top: 80px;
-  left: 0;
-  top: 0;
-  width: 100%;
-  height: 100%;
-  overflow: auto;
-  background-color: rgba(0,0,0,0.85);
-}
+    body {
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
 
-.modal-content {
-  margin: auto;
-  display: block;
-  width: 80%;
-  max-width: 500px;
-  border-radius: 12px;
-}
+    a {
+      color: var(--accent);
+    }
 
-.close {
-  position: absolute;
-  top: 30px;
-  right: 50px;
-  color: white;
-  font-size: 40px;
-  font-weight: bold;
-  cursor: pointer;
-}
-    
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    header {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 7px;
+      margin-bottom: 30px;
+    }
+
+    .photo {
+      width: 170px;
+      height: 170px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 4px solid #ffffff;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+      background: #ddd;
+      cursor: pointer;
+      transition: transform .3s ease;
+    }
+
+    .photo:hover {
+      transform: scale(1.05);
+    }
+
+    .photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+    }
+
+    h1 {
+      font-family: Lora, serif;
+      font-size: 30px;
+      margin-bottom: 3px;
+    }
+
+    .lead {
+      color: var(--muted);
+      font-size: 16px;
+      margin-bottom: 3px;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 13px;
+      max-width: 800px;
+    }
+
+    nav {
+      margin-top: 15px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    nav a {
+      padding: 6px 12px;
+      border-radius: 8px;
+      background: #fff;
+      border: 1px solid #e6edff;
+      text-decoration: none;
+      color: #000;
+      font-size: 13px;
+      font-weight: 600;
+      transition: .2s ease;
+    }
+
+    nav a:hover {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: 1fr 320px;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .card {
+      background: var(--card);
+      padding: 22px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      margin-bottom: 20px;
+    }
+
+    .h2 {
+      font-size: 19px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: #111827;
+    }
+
+    .h3 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 5px;
+      color: #111827;
+    }
+
+    .muted {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    p {
+      margin-bottom: 12px;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    li {
+      padding: 9px 0;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    li:last-child {
+      border-bottom: none;
+    }
+
+    .project {
+      padding: 15px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .project:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .project-label {
+      display: inline-block;
+      color: var(--accent);
+      background: #edf3ff;
+      border-radius: 5px;
+      padding: 3px 8px;
+      font-size: 11px;
+      font-weight: 700;
+      margin-bottom: 7px;
+    }
+
+    .project p {
+      font-size: 14px;
+      color: #424b57;
+      margin-bottom: 7px;
+    }
+
+    .tech {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 5px;
+    }
+
+    .highlight {
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .research-question {
+      background: #f4f7ff;
+      border-left: 3px solid var(--accent);
+      padding: 13px;
+      border-radius: 5px;
+      font-size: 14px;
+      margin-top: 10px;
+    }
+
+    .contact-links p {
+      overflow-wrap: anywhere;
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+
+    .download {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 9px 13px;
+      border-radius: 8px;
+      background: #fff;
+      border: 1px solid #e6edff;
+      color: #111;
+      font-weight: 600;
+      font-size: 13px;
+      text-decoration: none;
+      transition: .2s ease;
+    }
+
+    .download:hover {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .skill-group {
+      margin-bottom: 14px;
+    }
+
+    .skill-group:last-child {
+      margin-bottom: 0;
+    }
+
+    .skill-group strong {
+      display: block;
+      font-size: 13px;
+      margin-bottom: 4px;
+    }
+
+    .skill-group p {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      padding: 20px 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    footer a {
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    /* Image preview modal */
+
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 999;
+      padding: 70px 15px 20px;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      overflow: auto;
+      background-color: rgba(0,0,0,0.88);
+    }
+
+    .modal-content {
+      margin: auto;
+      display: block;
+      width: auto;
+      max-width: 90%;
+      max-height: 80vh;
+      border-radius: 12px;
+    }
+
+    .close {
+      position: absolute;
+      top: 20px;
+      right: 35px;
+      color: white;
+      font-size: 40px;
+      font-weight: bold;
+      cursor: pointer;
+      background: none;
+      border: none;
+    }
+
+    @media(max-width: 900px) {
+      main {
+        grid-template-columns: 1fr;
+      }
+
+      aside {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+        align-items: start;
+      }
+
+      aside .card {
+        margin-bottom: 0;
+      }
+    }
+
+    @media(max-width: 600px) {
+      .container {
+        padding: 13px;
+      }
+
+      .photo {
+        width: 125px;
+        height: 125px;
+      }
+
+      h1 {
+        font-size: 24px;
+      }
+
+      .lead {
+        font-size: 14px;
+      }
+
+      .meta {
+        font-size: 12px;
+      }
+
+      .card {
+        padding: 17px;
+      }
+
+      aside {
+        display: block;
+      }
+
+      aside .card {
+        margin-bottom: 18px;
+      }
+
+      nav {
+        gap: 7px;
+      }
+
+      nav a {
+        padding: 6px 9px;
+        font-size: 12px;
+      }
+
+      .modal-content {
+        max-width: 100%;
+      }
+
+      .close {
+        right: 20px;
+      }
+    }
   </style>
 </head>
 
 <body>
+
 <div class="container">
 
 <header>
+
   <div class="photo">
-  <img src="photo.jpg" alt="Paul Tandoh Asare" id="profilePhoto">
-</div>
+    <img src="photo.jpg" alt="Portrait of Paul Tandoh Asare" id="profilePhoto">
+  </div>
 
-<!-- Image Preview Modal -->
-<div id="imageModal" class="modal">
-  <span class="close">&times;</span>
-  <img class="modal-content" id="modalImg">
-</div>
-
-  
-
-
-
+  <div id="imageModal" class="modal" role="dialog" aria-modal="true" aria-label="Profile photograph preview">
+    <button class="close" type="button" aria-label="Close image preview">&times;</button>
+    <img class="modal-content" id="modalImg" alt="Enlarged profile photograph">
+  </div>
 
   <h1>PAUL TANDOH ASARE</h1>
-  <p class="lead">Computer Science | Software Engineering | Intelligent Information Systems</p>
- <p class="lead"> IT Graduate · Software Developer · Aspiring Computer Science Researcher</p>
-  <div class="meta">  Accra, Ghana •
-    Research interests: Artificial Intelligence, Machine Learning, Intelligent Information Systems, Software Engineering and Cybersecurity.
-    
-    • kptandonh@gmail.com • +233 54 8 999 107 </div>
+
+  <p class="lead">
+    Computer Science | Software Engineering | Intelligent Information Systems
+  </p>
+
+  <p class="lead">
+    IT Graduate · Software Developer · Aspiring Computer Science Researcher
+  </p>
+
+  <div class="meta">
+    Accra, Ghana · Artificial Intelligence · Machine Learning ·
+    Intelligent Information Systems · Software Engineering · Cybersecurity
+    <br>
+    <a href="mailto:kptandonh@gmail.com">kptandonh@gmail.com</a>
+    · +233 59 118 5079
+  </div>
 
   <nav>
     <a href="#about">About</a>
+    <a href="#education">Education</a>
     <a href="#research">Research</a>
     <a href="#projects">Projects</a>
-    <a href="#teaching">Teaching</a>
     <a href="#experience">Experience</a>
-    <a href="#impact">Impact</a>
+    <a href="#skills">Skills</a>
     <a href="#contact">Contact</a>
   </nav>
+
 </header>
 
 <main>
 
 <section>
 
-<div class="card" id="about">
-  <div class="h2">About</div>
-  <p>
-    I am an incoming Master of Science in Cybersecurity student with a background in Information Technology Education and secure software development. 
-    My work focuses on secure system architecture, network protection, authentication systems, and public-sector cybersecurity resilience.
-  </p>
-  <p>
-    I combine research-driven thinking with practical implementation — designing secure web applications, analyzing system vulnerabilities, 
-    and leading cybersecurity awareness initiatives in underserved communities. My goal is to contribute to secure digital infrastructure 
-    while advancing inclusive STEM education.
-  </p>
-</div>
+  <!-- ABOUT -->
 
-<div class="card" id="research">
-  <div class="h2">Research Interests</div>
-  <ul>
-    <li><strong>Secure Software Design</strong> — Authentication, access control, and secure system architecture</li>
-    <li><strong>Public Sector Cybersecurity</strong> — Data communication protection and infrastructure resilience</li>
-    <li><strong>Network & Cloud Security</strong> — VPNs, firewalls, and secure deployment practices</li>
-    <li><strong>Cybersecurity Awareness in Emerging Economies</strong></li>
-  </ul>
+  <div class="card" id="about">
 
-  <br>
-  <div class="h2">Research in Progress</div>
-  <ul>
-    <li><strong>Securing Ghana Police Data Communication Systems</strong> — Ongoing collaborative research with Amos Frimpong</li>
-    <li><strong>Anomaly Detection & Secure Authentication Using Machine Learning</strong> — Exploratory research (SVM, Random Forest, LSTM)</li>
-    <li><strong>Impact of Remote Work on Employee Productivity and Job Satisfaction</strong> — Case study research</li>
-  </ul>
-</div>
+    <div class="h2">About Me</div>
 
-<div class="card" id="projects">
-  <div class="h2">Selected Technical Projects</div>
-  <ul>
-    <li>
-      <strong>School Management System</strong> — Secure academic management platform with role-based authentication and database security
-    </li>
-    <li>
-      <strong>Event Voting System</strong> — Real-time voting application with fraud-prevention and result verification mechanisms
-    </li>
-    <li>
-      <strong>Find Hostel Platform</strong> — Secure web-based housing platform implementing encryption and authentication controls
-    </li>
-  </ul>
-</div>
+    <p>
+      I am an Information Technology Education graduate from the
+      University of Education, Winneba, Ghana, with a strong interest
+      in computer science research, software development, and the
+      application of emerging technologies to real-world problems.
+    </p>
 
-<div class="card" id="teaching">
-  <div class="h2">Teaching & Academic Engagement</div>
-  <ul>
-    <li>Research Methods Facilitator — University of Education, Winneba</li>
-    <li>ICT Teacher (Internship) — Denkyemouso M/A Basic School</li>
-    <li>Software Training Facilitator — The Trust Hospital</li>
-    <li>STEM Outreach Volunteer — Rural and underserved communities</li>
-  </ul>
-</div>
+    <p>
+      My academic background and practical experience have exposed me
+      to programming, database systems, software engineering,
+      artificial intelligence, computer networks, information systems,
+      and research methods.
+    </p>
 
-<div class="card" id="experience">
-  <div class="h2">Professional Experience</div>
-  <ul>
-    <li>
-      <strong>CCTV Control Room Technician</strong> — The Trust Hospital (2024–Present)  
-      Surveillance systems management, secure data monitoring, network integrity support
-    </li>
-    <li>
-      <strong>IT Infrastructure (National Service)</strong> — Parliament House of Ghana (2022–2023)  
-      LAN/WAN support, firewall configuration, VPN deployment
-    </li>
-    <li>
-      <strong>Freelance Software Developer</strong> — Secure web and desktop systems
-    </li>
-  </ul>
-</div>
+    <p>
+      I have designed and developed software solutions for educational
+      administration, digital connectivity, and information management.
+      These experiences have strengthened my interest in building
+      reliable, intelligent, accessible, and secure technology systems.
+    </p>
 
-<div class="card" id="impact">
-  <div class="h2">Community Impact</div>
-  <ul>
-    <li>Led mobile money fraud awareness workshops (2024–2025)</li>
-    <li>Organized volunteer ICT teaching programs in Sekruwa and Mampong communities</li>
-    <li>Delivered digital safety training to market women and non-literate community members</li>
-    <li>3+ years of sustained STEM outreach engagement</li>
-  </ul>
-</div>
+    <p>
+      My long-term goal is to contribute to computer science research,
+      higher education, and technology innovation, particularly through
+      solutions that address practical challenges in Ghana and other
+      developing communities.
+    </p>
+
+  </div>
+
+  <!-- EDUCATION -->
+
+  <div class="card" id="education">
+
+    <div class="h2">Education</div>
+
+    <div class="h3">Bachelor of Science in Information Technology Education</div>
+
+    <p class="muted">
+      University of Education, Winneba, Ghana
+      <br>
+      August 2018 – July 2022
+    </p>
+
+    <p>
+      <strong>Second Class Upper Division</strong>
+      <br>
+      Cumulative Grade Point Average: 3.36/4.00
+    </p>
+
+    <p>
+      Relevant academic areas include:
+    </p>
+
+    <ul>
+      <li>Artificial Intelligence</li>
+      <li>Object-Oriented Programming and Data Structures</li>
+      <li>Database Concepts, Design and Development</li>
+      <li>Software Engineering and Systems Analysis</li>
+      <li>Web Technologies and Distributed Systems</li>
+      <li>Computer Networks and Network Administration</li>
+      <li>Operating Systems and Computer Architecture</li>
+      <li>Research Methods, Probability and Statistics</li>
+    </ul>
+
+  </div>
+
+  <!-- RESEARCH -->
+
+  <div class="card" id="research">
+
+    <div class="h2">Research Interests</div>
+
+    <p>
+      My research interests centre on the design, development,
+      evaluation, and responsible application of intelligent
+      computing systems.
+    </p>
+
+    <ul>
+      <li>
+        <strong>Artificial Intelligence and Machine Learning</strong>
+        — Applying intelligent computational techniques to practical
+        problems and information systems.
+      </li>
+
+      <li>
+        <strong>Intelligent Educational Information Systems</strong>
+        — Data-driven educational platforms, academic decision support,
+        and student performance monitoring.
+      </li>
+
+      <li>
+        <strong>Software Engineering</strong>
+        — Reliable software architecture, system integration,
+        application development, and software quality.
+      </li>
+
+      <li>
+        <strong>Data Science and Analytics</strong>
+        — Using structured data to support evidence-based decisions
+        and improve information systems.
+      </li>
+
+      <li>
+        <strong>Cybersecurity and Secure Information Systems</strong>
+        — Authentication, access control, data protection,
+        and the security of connected systems.
+      </li>
+    </ul>
+
+    <br>
+
+    <div class="h2">Potential Doctoral Research Direction</div>
+
+    <p>
+      One area I am particularly interested in exploring is the
+      application of interpretable machine-learning techniques
+      to educational decision-support systems.
+    </p>
+
+    <div class="research-question">
+      <strong>Potential research question:</strong>
+      <br>
+      How can interpretable machine-learning models be developed
+      and evaluated to support the early identification of students
+      at academic risk in resource-constrained educational institutions?
+    </div>
+
+    <p class="muted" style="margin-top:12px">
+      This is an initial research direction that I hope to refine
+      through doctoral coursework, faculty guidance, and further
+      investigation.
+    </p>
+
+  </div>
+
+  <!-- PROJECTS -->
+
+  <div class="card" id="projects">
+
+    <div class="h2">Selected Software Development Projects</div>
+
+    <p class="muted">
+      Selected projects demonstrating my experience in software
+      development, database integration, system design, and
+      technology implementation.
+    </p>
+
+    <!-- PROJECT 1 -->
+
+    <div class="project">
+
+      <span class="project-label">Undergraduate Research Project</span>
+
+      <div class="h3">1. School Management System</div>
+
+      <p>
+        <strong>Case Study:</strong>
+        St. Monica’s Junior High School
+      </p>
+
+      <p>
+        Led a two-member development team and personally developed
+        a web-based School Management System as my undergraduate
+        final-year project.
+      </p>
+
+      <p>
+        The system was designed to improve school administration
+        by enabling parents to monitor students' academic progress,
+        accomplishments, and financial records through a digital
+        platform rather than relying entirely on manual reporting
+        and record-keeping processes.
+      </p>
+
+      <p>
+        I was responsible for the system's development and worked
+        on its database, application functionality, and user-facing
+        components. The project involved questionnaire-based
+        requirements gathering, system implementation, functional
+        testing, and user testing.
+      </p>
+
+      <p class="tech">
+        <strong>Technologies:</strong>
+        PHP, MySQL, JavaScript, HTML, CSS, AJAX
+      </p>
+
+      <p class="tech">
+        <strong>Research methods:</strong>
+        Questionnaires, purposive sampling, and simple random sampling.
+      </p>
+
+    </div>
+
+    <!-- PROJECT 2 -->
+
+    <div class="project">
+
+      <span class="project-label">Independent Software Development</span>
+
+      <div class="h3">2. Mampong WiFi – Integrated Hotspot Management Platform</div>
+
+      <p>
+        Independently designed and developed a paid Wi-Fi hotspot
+        management platform for Asante Mampong, Ghana.
+      </p>
+
+      <p>
+        The platform integrates a web-based customer experience,
+        payment processing, subscription management, and MikroTik
+        network infrastructure to support the delivery of paid
+        internet access.
+      </p>
+
+      <p>
+        I developed the customer-facing web application and
+        integrated backend services for customer registration,
+        authentication, payment processing, subscription activation,
+        and renewal management.
+      </p>
+
+      <p>
+        A key part of the project involved integrating Supabase
+        backend services with a MikroTik hEX S router so that
+        verified transactions could trigger hotspot account
+        provisioning and subscription-related network operations.
+      </p>
+
+      <p>
+        This project strengthened my practical experience in
+        full-stack development, API integration, database-backed
+        applications, network configuration, and the coordination
+        of software systems with physical network infrastructure.
+      </p>
+
+      <p class="tech">
+        <strong>Technologies and platforms:</strong>
+        JavaScript, HTML, CSS, Supabase, Paystack, MikroTik RouterOS
+      </p>
+
+    </div>
+
+    <!-- PROJECT 3 -->
+
+    <div class="project">
+
+      <span class="project-label">Collaborative Software Development</span>
+
+      <div class="h3">3. The School Manager Pro System (TSMS)</div>
+
+      <p>
+        Participated in the development of The School Manager Pro
+        System, a comprehensive school management platform developed
+        collaboratively by a three-member software development team
+        at Lerynova Technologies.
+      </p>
+
+      <p>
+        The platform brings together 67 functional modules designed
+        to support different aspects of school administration,
+        academic management, and institutional information handling.
+      </p>
+
+      <p>
+        My responsibilities included developing the frontend
+        using React, contributing to the wider development process,
+        preparing project documentation, and participating in
+        the integration of AI-powered functionality.
+      </p>
+
+      <p>
+        The platform includes AI-supported features such as
+        academic performance predictions and automated report
+        remarks, helping demonstrate how intelligent functionality
+        can be incorporated into practical educational information
+        systems.
+      </p>
+
+      <p class="tech">
+        <strong>Technologies:</strong>
+        React, JavaScript, and integrated backend services.
+      </p>
+
+      <p class="tech">
+        <strong>My contribution:</strong>
+        Frontend development, documentation, team collaboration,
+        and AI feature integration.
+      </p>
+
+    </div>
+
+    <!-- PROJECT 4 -->
+
+    <div class="project">
+
+      <span class="project-label">Software Development</span>
+
+      <div class="h3">4. Event Voting System</div>
+
+      <p>
+        A digital voting application designed to support event-based
+        voting processes. The project focuses on moving voting
+        activities into a structured digital environment, with
+        attention to voting integrity and result verification.
+      </p>
+
+      <p>
+        This project reflects my interest in developing information
+        systems that support transparent, organised, and accessible
+        digital processes.
+      </p>
+
+    </div>
+
+  </div>
+
+  <!-- EXPERIENCE -->
+
+  <div class="card" id="experience">
+
+    <div class="h2">Professional Experience</div>
+
+    <div class="project">
+
+      <div class="h3">IT Support – The Trust Hospital</div>
+
+      <p class="muted">September 2024 – December 2025</p>
+
+      <p>
+        Provided IT support within a healthcare environment,
+        assisting users with information systems and technology
+        operations.
+      </p>
+
+      <ul>
+        <li>Supported users of Electronic Medical Records and Hospital Information Systems.</li>
+        <li>Provided technical assistance for laboratory, pharmacy, and billing systems.</li>
+        <li>Assisted with troubleshooting computer systems and application-related issues.</li>
+        <li>Contributed to the availability and effective use of digital systems supporting hospital operations.</li>
+      </ul>
+
+    </div>
+
+    <div class="project">
+
+      <div class="h3">IT Support – National Service, Parliament House of Ghana</div>
+
+      <p class="muted">2022 – 2023</p>
+
+      <p>
+        Gained practical experience supporting IT operations
+        within a public-sector institutional environment.
+      </p>
+
+      <ul>
+        <li>Assisted with computer troubleshooting and maintenance.</li>
+        <li>Provided general technical support to users.</li>
+        <li>Supported routine IT operations and technology-related tasks.</li>
+      </ul>
+
+    </div>
+
+    <div class="project">
+
+      <div class="h3">Data Officer – Ghana 2021 Population and Housing Census</div>
+
+      <p class="muted">2021</p>
+
+      <p>
+        Participated in census-related data collection and
+        data-entry activities, contributing to the structured
+        collection and recording of population information.
+      </p>
+
+    </div>
+
+    <div class="project">
+
+      <div class="h3">Typist and Data Support – Expert Print Ghana</div>
+
+      <p>
+        Supported document preparation, typing, and data-related
+        tasks, developing practical experience in digital
+        documentation and information handling.
+      </p>
+
+    </div>
+
+  </div>
+
+  <!-- PROFESSIONAL DEVELOPMENT -->
+
+  <div class="card" id="development">
+
+    <div class="h2">Technology and Innovation</div>
+
+    <p>
+      Beyond formal academic and professional experience, I am
+      actively interested in using software development to solve
+      practical problems.
+    </p>
+
+    <p>
+      Through my involvement with Lerynova Technologies and
+      independent development initiatives, I have gained experience
+      translating ideas into functional digital solutions,
+      collaborating with developers, integrating external services,
+      and supporting the implementation of technology platforms.
+    </p>
+
+    <p>
+      My interests include educational technology, digital
+      infrastructure, accessible information systems, and the
+      responsible integration of intelligent features into
+      software applications.
+    </p>
+
+  </div>
 
 </section>
 
+<!-- SIDEBAR -->
+
 <aside>
 
-<div class="card" id="contact">
-  <div class="h2">Contact</div>
-  <p>Email: <a href="mailto:kptandonh@gmail.com">kptandonh@gmail.com</a></p>
-  <p>Phone: +233 59 118 5079</p>
-  <p>Location: Accra, Ghana</p>
-  <br>
-  <a href="Paul_Tandoh_Asare_Resume.pdf" download style="display:inline-block;padding:8px 12px;border-radius:8px;background:#fff;border:1px solid #e6edff;font-weight:600;text-decoration:none">
-    Download Resume (PDF)
-  </a>
-</div>
+  <!-- CONTACT -->
 
-<div class="card">
-  <div class="h2">Technical Skills</div>
-  <ul>
-    <li><strong>Programming:</strong> HTML, CSS, JavaScript, PHP, Python</li>
-    <li><strong>Networking:</strong> LAN/WAN, VPN setup</li>
-    <li><strong>Cybersecurity:</strong> Firewall configuration, access control, penetration testing fundamentals</li>
-    <li><strong>Tools:</strong> Git, MySQL, SPSS, Microsoft Office Suite</li>
-  </ul>
-</div>
+  <div class="card" id="contact">
+
+    <div class="h2">Contact</div>
+
+    <div class="contact-links">
+
+      <p>
+        <strong>Email:</strong>
+        <a href="mailto:kptandonh@gmail.com">kptandonh@gmail.com</a>
+      </p>
+
+      <p>
+        <strong>Phone:</strong>
+        +233 59 118 5079
+      </p>
+
+      <p>
+        <strong>Location:</strong>
+        Accra, Ghana
+      </p>
+
+      <p>
+        <strong>LinkedIn:</strong>
+        <a href="https://linkedin.com/in/paul-tandoh-asare-b19072242" target="_blank" rel="noopener noreferrer">
+          Professional Profile
+        </a>
+      </p>
+
+      <p>
+        <strong>GitHub:</strong>
+        <a href="https://github.com/kwabenapadev" target="_blank" rel="noopener noreferrer">
+          GitHub Profile
+        </a>
+      </p>
+
+    </div>
+
+    <a href="Paul_Tandoh_Asare_Resume.pdf" download class="download">
+      Download Academic CV (PDF)
+    </a>
+
+  </div>
+
+  <!-- TECHNICAL SKILLS -->
+
+  <div class="card" id="skills">
+
+    <div class="h2">Technical Skills</div>
+
+    <div class="skill-group">
+      <strong>Programming and Web Development</strong>
+      <p>HTML, CSS, JavaScript, PHP, React</p>
+    </div>
+
+    <div class="skill-group">
+      <strong>Databases and Backend Platforms</strong>
+      <p>MySQL, Supabase</p>
+    </div>
+
+    <div class="skill-group">
+      <strong>Networking and Infrastructure</strong>
+      <p>Basic LAN/WAN concepts, MikroTik RouterOS, hotspot configuration</p>
+    </div>
+
+    <div class="skill-group">
+      <strong>Data Analysis and Research Tools</strong>
+      <p>Microsoft Excel, SPSS, questionnaire-based data collection</p>
+    </div>
+
+    <div class="skill-group">
+      <strong>Productivity and Documentation</strong>
+      <p>Microsoft Word, PowerPoint, Microsoft Access</p>
+    </div>
+
+    <div class="skill-group">
+      <strong>Digital Media and Design</strong>
+      <p>Adobe Photoshop, Canva, CapCut, Adobe Premiere Pro, Audacity</p>
+    </div>
+
+  </div>
+
+  <!-- RESEARCH FOCUS -->
+
+  <div class="card">
+
+    <div class="h2">Research Focus</div>
+
+    <ul>
+      <li>Artificial Intelligence</li>
+      <li>Machine Learning</li>
+      <li>Educational Technology</li>
+      <li>Intelligent Information Systems</li>
+      <li>Software Engineering</li>
+      <li>Data-Driven Decision Support</li>
+      <li>Cybersecurity</li>
+    </ul>
+
+  </div>
+
+  <!-- CAREER GOAL -->
+
+  <div class="card">
+
+    <div class="h2">Academic Goals</div>
+
+    <p class="muted">
+      To advance my knowledge through doctoral study, contribute
+      to meaningful computer science research, and develop
+      technology solutions that improve education, institutional
+      systems, and digital infrastructure.
+    </p>
+
+  </div>
 
 </aside>
 
 </main>
 
 <footer>
-  Built by Paul Tandoh Asare • 
-  <a href="https://linkedin.com/in/paul-tandoh-asare-b19072242" target="_blank">LinkedIn</a> • 
-  <a href="https://github.com/kwabenapadev" target="_blank">GitHub</a>
+
+  Built by Paul Tandoh Asare
+
+  <br>
+
+  <a href="https://linkedin.com/in/paul-tandoh-asare-b19072242" target="_blank" rel="noopener noreferrer">
+    LinkedIn
+  </a>
+
+  ·
+
+  <a href="https://github.com/kwabenapadev" target="_blank" rel="noopener noreferrer">
+    GitHub
+  </a>
+
+  <br>
+
+  <span class="muted">
+    Computer Science · Software Engineering · Intelligent Systems
+  </span>
+
 </footer>
 
 </div>
@@ -256,26 +1028,27 @@
   const modalImg = document.getElementById("modalImg");
   const closeBtn = document.querySelector(".close");
 
-  img.onclick = function(){
+  img.addEventListener("click", function () {
     modal.style.display = "block";
     modalImg.src = this.src;
-  }
+  });
 
-  closeBtn.onclick = function() {
+  closeBtn.addEventListener("click", function () {
     modal.style.display = "none";
-  }
+  });
 
-  window.onclick = function(event) {
-    if (event.target == modal) {
+  modal.addEventListener("click", function (event) {
+    if (event.target === modal) {
       modal.style.display = "none";
     }
-  }
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") {
+      modal.style.display = "none";
+    }
+  });
 </script>
 
-  
 </body>
 </html>
-
-
-
-
